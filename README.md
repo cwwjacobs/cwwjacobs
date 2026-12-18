@@ -24,11 +24,11 @@ Both changes turn silent correctness risks into explicit, testable invariants: *
 ### [DIF Defense](https://github.com/cwwjacobs/dif-defense)
 Working research prototype for **behavioral prompt-injection detection in bounded agent workflows**. Compares observable traces against a frozen Kernel of forbidden tools, outputs, and state mutations; can use a known-clean baseline and returns bounded `clean` / `warn` / `compromised` verdicts without claiming access to hidden model reasoning.
 
-### [Terminus AEGIS Protocol](https://github.com/cwwjacobs/terminus-aegis-protocol)
-Safe agent web traversal and observability built around **frozen user intent, SSRF-hardened ingress, receipted packet evaluation, Trust Reports, and Agent Flight Recorder replay**. External web content can become evidence, but never implicit authority.
+### [Crumple Zone](https://github.com/cwwjacobs/crumple-zone)
+Single-use Firecracker microVM evidence chamber (Build Target 1) for exercising an isolated Codex CLI against a synthetic poisoned MCP tool fixture. All model requests and tool calls cross host-owned mediators, raw guest output stays quarantined, and runs produce deterministic policy replays and hash-bound evidence envelopes (scripted mock provider in Build Target 1).
 
-### [cindermote](https://github.com/cwwjacobs/cindermote)
-Collapse-ready runtime for untrusted agent material inside disposable Firecracker microVMs. Every run is bounded, observed, and burnable: receipts at the boundary, nothing persistent by default. Apache-2.0.
+### [CINDERmVM](https://github.com/cwwjacobs/CINDERmVM)
+Experimental Firecracker microVM containment runtime for untrusted LLM skills (passive `skill.md` inspection) and passive Chromium/CDP web inspection behind a pinned-DNS CONNECT proxy. Only bounded classifications, hashes, and HMAC-signed receipts cross to the trusted host; full guest transcripts are HPKE-sealed to an offline key.
 
 ### [Local Eval Foundry](https://github.com/cwwjacobs/local-eval-foundry)
 Deterministic, provenance-bound AI evaluation infrastructure. Sealed scoring, reproducible benchmark packs, and auditable run receipts — evals that can be replayed, challenged, and verified instead of trusted.
@@ -63,9 +63,9 @@ A local-first JSON and JSONL browser tool. No backend, no account, no telemetry,
 ## Contact
 
 **Corey Jacobs**  
-Commercial licensing / project inquiries: **coresynth@gmail.com** · **cjacobs@gtdataworks.com**
+Commercial licensing / project inquiries: **hello@gtdataworks.com** · **cjacobs@gtdataworks.com**
 
 [Gold Trace Dataworks](https://gtdataworks.com) — evidence-bound dataset production  
 [Terminus Protocol](https://terminusprotocol.io) — the U-KSL method and core canon
 
-Most current releases are source-available under the PolyForm Noncommercial license (cindermote is Apache-2.0). Repository-specific license files control permitted use.
+Most current releases are source-available under the PolyForm Noncommercial license. Repository-specific license files control permitted use.
