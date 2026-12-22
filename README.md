@@ -1,8 +1,16 @@
 # Corey Jacobs
 
-I build evidence-first infrastructure for AI systems: observable agent runs, deterministic verification, bounded authority, reproducible proof, and local-first tooling.
+I build AI benchmarks and tools for checking an agent’s claims against its recorded actions. **Probabilistic systems should leave deterministic evidence behind.**
 
-The common thread is simple: **probabilistic systems should leave deterministic evidence behind.**
+## Featured benchmarks and evaluation tools
+
+| Project | What it shows | Evidence |
+| --- | --- | --- |
+| [**Context Lift**](https://github.com/cwwjacobs/llm-context-lift-eval) | The study compares 420 coding attempts. At 2,048 tokens, selected instructions raised Gemma 4 E4B’s score from 3/30 to 19/30 on knowledge tasks. | [Case study](https://github.com/cwwjacobs/llm-context-lift-eval/blob/portfolio-2026.12.22/CASE_STUDY.md) |
+| [**Cyber Eval Samples**](https://github.com/cwwjacobs/Cyber-Eval-Samples) | Two runnable Harbor tasks. Both reference solutions earned full credit and both empty submissions scored zero. | [Control runs](https://github.com/cwwjacobs/Cyber-Eval-Samples/releases/tag/portfolio-2026.12.22) |
+| [**Idempotent Retry**](https://github.com/cwwjacobs/coding-agent-eval-idempotent-retry) | A coding benchmark checks for duplicate charges and incorrect receipts after simulated payment timeouts. | [Test matrix](https://github.com/cwwjacobs/coding-agent-eval-idempotent-retry/blob/portfolio-2026.12.22/results/SUMMARY.md) |
+| [**Agent Flight Recorder**](https://github.com/cwwjacobs/agent-flight-recorder) | Records tool calls and results for replay. The checkout grader withholds a score when a claimed success contradicts the recorded charge. | [Replay grader](https://github.com/cwwjacobs/agent-flight-recorder/blob/portfolio-2026.12.22/examples/counterfactual_replay/grader.py) |
+| [**Gold Trace Datasets**](https://github.com/cwwjacobs/Gold-Trace-Datasets) | Ten synthetic security investigations include 154 reference tool calls. Each final report can be checked against what the agent observed. | [Dataset card](https://github.com/cwwjacobs/Gold-Trace-Datasets/blob/portfolio-2026.12.22/previews/cyber-defense-public-v1/DATASET_CARD.md) |
 
 ## Current focus
 
@@ -32,9 +40,6 @@ Experimental Firecracker microVM containment runtime for untrusted LLM skills (p
 
 ### [Local Eval Foundry](https://github.com/cwwjacobs/local-eval-foundry)
 Deterministic, provenance-bound AI evaluation infrastructure. Sealed scoring, reproducible benchmark packs, and auditable run receipts — evals that can be replayed, challenged, and verified instead of trusted.
-
-### [Agent Flight Recorder](https://github.com/cwwjacobs/agent-flight-recorder)
-Local-first observability for tool-using agents. Captures model calls, tool activity, state, checkpoints, replay evidence, exports, regression cases, and eval seeds.
 
 ### [Terminus Release Protocol](https://github.com/cwwjacobs/terminus-release-protocol)
 Evidence-backed release machinery for AI capabilities. Runs controlled baseline/augmented pairs, admits claims through deterministic proof, and only renders release media after the evidence survives independent verification.
